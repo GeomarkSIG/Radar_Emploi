@@ -197,14 +197,14 @@ footer a{color:var(--accent-ink); font-weight:600;}
 <script>
 const STATS = {
  "derniere_maj": "2026-12-11",
- "total": 638,
- "total_mentions": 900,
+ "total": 639,
+ "total_mentions": 901,
  "avec_date_publication": 608,
  "slices": [
   {
    "source": "Jobijoba",
    "count": 203,
-   "pct": 22.6
+   "pct": 22.5
   },
   {
    "source": "LinkedIn",
@@ -257,9 +257,9 @@ const STATS = {
    "pct": 1.6
   },
   {
-   "source": "Autres (6 sites)",
-   "count": 32,
-   "pct": 3.6,
+   "source": "Autres (7 sites)",
+   "count": 33,
+   "pct": 3.7,
    "detail": [
     {
      "source": "geomatik.ch",
@@ -284,6 +284,10 @@ const STATS = {
     {
      "source": "Civiweb (VIE/VIA)",
      "count": 2
+    },
+    {
+     "source": "coordinationsud.org",
+     "count": 1
     }
    ]
   }
@@ -293,7 +297,7 @@ const STATS = {
    "key": "jobijoba.com",
    "source": "Jobijoba",
    "count": 203,
-   "pct": 22.6
+   "pct": 22.5
   },
   {
    "key": "linkedin.com",
@@ -390,6 +394,12 @@ const STATS = {
    "source": "Civiweb (VIE/VIA)",
    "count": 2,
    "pct": 0.2
+  },
+  {
+   "key": "coordinationsud.org",
+   "source": "coordinationsud.org",
+   "count": 1,
+   "pct": 0.1
   }
  ]
 };
@@ -498,6 +508,9 @@ const SRC = {
   'afigeo.asso.fr': {type:'Emploi', st:'auto',
     desc:"Association française pour l'information géographique : rubrique « Opportunités » (offres de ses adhérents, écosystème géonumérique).",
     how:"Actualités de la catégorie Opportunités, filtrées sur des mots de recrutement ; très peu de volume (0 à 1 offre par semaine)."},
+  'coordinationsud.org': {type:'Emploi / solidarité internationale', st:'auto',
+    desc:"Plateforme emploi de Coordination SUD (ONG françaises de solidarité internationale) : missions humanitaires et de développement, très rarement géospatiales (SIG/cartographie surtout mentionné comme compétence annexe).",
+    how:"Recherche en texte intégral (SIG, géomatique, cartographie, QGIS, télédétection…) ; très peu d'annonces retenues, l'essentiel du volume étant hors sujet (SIG cité en compétence d'équipe, pas le cœur du poste)."},
   'cgf.pf': {type:'Emploi public', st:'manual',
     desc:"Centre de gestion et de formation de la fonction publique communale de Polynésie française : avis de recrutement.",
     how:"Relevé à la main (un PDF par offre) ; très peu d'annonces géospatiales."},
