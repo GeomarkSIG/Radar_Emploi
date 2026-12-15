@@ -1,4 +1,4 @@
-# Radar Emploi SIG & Géomatique
+# Radar GéoSIG — Emploi SIG & Géomatique
 
 Carte interactive des offres **en cours** en cartographie, SIG, géomatique et télédétection :
 emplois (CDI, CDD, intérim, stage, alternance, VSC/VIE/VIA, freelance) et appels d'offres, en
