@@ -54,6 +54,29 @@ La page est régénérée et republiée chaque jour par une routine automatisée
 qui construisent les données puis produisent `index.html`). Les scripts et le fichier de suivi
 ne sont pas dans ce dépôt : `index.html` est le résultat prêt à héberger.
 
+## Réutilisation et citation
+
+Code et données de ce projet sont ouverts, sous deux licences distinctes :
+
+- **Code** (scripts de collecte, de géocodage, template HTML) : [MIT](./LICENSE) — Robin Maume /
+  Geomark Solutions SIG. Toute copie ou réutilisation du code doit conserver la mention de
+  copyright présente dans `LICENSE`.
+- **Données et contenu** (la compilation d'annonces elle-même, telle qu'affichée sur la carte) :
+  [Creative Commons BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) — toute
+  réutilisation, republication ou reprise de tout ou partie des données doit citer la source.
+
+**Pour citer ce travail**, par exemple en bibliographie, dans un article ou sur une autre page :
+
+> Radar GéoSIG — Emploi SIG & Géomatique, Geomark Solutions SIG (Robin Maume),
+> https://geomarksig.github.io/Radar_Emploi/
+
+Si vous vous inspirez du **principe** du projet (une carte vivante, mise à jour en continu, des
+annonces géospatiales en cours) pour créer un outil similaire sans reprendre le code ni les
+données : aucune licence ne peut l'exiger — une idée ne se protège pas juridiquement — mais une
+mention ou un lien vers ce projet est une marque de courtoisie appréciée dans la communauté
+SIG/géomatique.
+
 ## Licence
 
-[MIT](./LICENSE) — Robin Maume / Geomark Solutions SIG.
+[MIT](./LICENSE) pour le code — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr)
+pour les données et le contenu. Robin Maume / Geomark Solutions SIG.
